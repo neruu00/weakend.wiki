@@ -1,2 +1,2 @@
-[1. 프로젝트 시작하기](https://github.com/neruu00/weakend/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0)<br>
-[2. 마크다운 사용법](https://github.com/neruu00/weakend/wiki/%EB%A7%88%ED%81%AC%EB%8B%A4%EC%9A%B4-%EC%82%AC%EC%9A%A9%EB%B2%95)
+[프로젝트 시작하기](https://github.com/neruu00/weakend/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0)<br>
+[마크다운 사용법](https://github.com/neruu00/weakend/wiki/%EB%A7%88%ED%81%AC%EB%8B%A4%EC%9A%B4-%EC%82%AC%EC%9A%A9%EB%B2%95)
